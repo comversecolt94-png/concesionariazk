@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZK Mendoza Motos | Vive la pasión en dos ruedas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo-zkmendoza.png" alt="Logo ZK Mendoza" class="logo-img">
+            <span class="logo-text">ZK MENDOZA MOTOS</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html#inicio">INICIO</a></li>
+            <li><a href="index.html#catalogo">CATÁLOGO</a></li>
+            <li><a href="nosotros.html">NOSOTROS</a></li>
+        </ul>
+        <a href="https://api.whatsapp.com/send/?phone=573052807760" class="btn-contacto" target="_blank">Contacto</a>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>VIVE LA PASIÓN EN DOS RUEDAS</h1>
+        </div>
+    </header>
+
+    <section id="catalogo" class="catalogo-section">
+        <h2 class="section-title">EXPLORA NUESTRAS MÁQUINAS</h2>
+        
+        <div class="filtros">
+            <div class="filtros-botones" id="filter-buttons">
+                <button class="filter-btn active" data-estado="Todas">Todas</button>
+                <button class="filter-btn" data-estado="Nueva">Nuevas</button>
+                <button class="filter-btn" data-estado="Usada">Usadas</button>
+            </div>
+            <div class="filtro-marca">
+                <select id="brand-select">
+                    <option value="Todas">Filtrar por Marca: Todas</option>
+                    <option value="Honda">Honda</option>
+                    <option value="Yamaha">Yamaha</option>
+                    <option value="Suzuki">Suzuki</option>
+                    <option value="KTM">KTM</option>
+                    <option value="Bajaj">Bajaj</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="bike-grid" id="bike-grid"></div>
+    </section>
+
+    <div id="bike-modal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal"><i class="fa-solid fa-arrow-left"></i> Volver al Catálogo</button>
+            <div class="modal-layout">
+                <div class="modal-image-container" id="modal-image"></div>
+                <div class="modal-details">
+                    <h2 id="modal-title" class="bike-title"></h2>
+                    <h3 id="modal-price" class="bike-price"></h3>
+                    <div class="specs-grid" id="modal-specs"></div>
+                    <div class="modal-actions">
+                        <a href="#" id="modal-whatsapp-btn" class="btn-asesor" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i> COTIZAR POR WHATSAPP
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
