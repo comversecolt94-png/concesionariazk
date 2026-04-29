@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros | ZK Mendoza Motos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .nosotros-hero { background: var(--dark); color: white; padding: 100px 5%; text-align: center; }
+        .nosotros-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 80px 5%; margin-top: -50px; }
+        .pilar-card { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); text-align: center; border-top: 5px solid var(--primary); }
+        .pilar-card i { font-size: 3rem; color: var(--primary); margin-bottom: 20px; }
+        .pilar-card h3 { margin-bottom: 15px; }
+        .historia-full { padding: 80px 5%; display: flex; gap: 50px; align-items: center; }
+        .historia-img { flex: 1; }
+        .historia-img img { width: 100%; border-radius: 20px; filter: grayscale(100%) contrast(1.2); }
+        .historia-text { flex: 1; }
+        @media (max-width: 768px) { .nosotros-grid, .historia-full { grid-template-columns: 1fr; flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <!-- Copiar la misma <nav> del index -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo-zkmendoza.png" alt="Logo ZK Mendoza" class="logo-img">
+            <span class="logo-text">ZK MENDOZA MOTOS</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html#inicio">INICIO</a></li>
+            <li><a href="index.html#catalogo">CATÁLOGO</a></li>
+            <li><a href="nosotros.html">NOSOTROS</a></li>
+        </ul>
+        <a href="https://api.whatsapp.com/send/?phone=573052807760" class="btn-contacto" target="_blank">Contacto</a>
+    </nav>
+
+    <header class="nosotros-hero">
+        <h1>NUESTRA ESENCIA</h1>
+        <p>Más que una venta, somos una comunidad de motociclistas en Barranquilla.</p>
+    </header>
+
+    <section class="nosotros-grid">
+        <div class="pilar-card">
+            <i class="fa-solid fa-handshake"></i>
+            <h3>Confianza</h3>
+            <p>Garantizamos la procedencia y el estado mecánico de cada máquina que entregamos.</p>
+        </div>
+        <div class="pilar-card">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Velocidad</h3>
+            <p>Trámites rápidos y asesoría personalizada para que no pierdas ni un segundo.</p>
+        </div>
+        <div class="pilar-card">
+            <i class="fa-solid fa-wrench"></i>
+            <h3>Soporte</h3>
+            <p>Acompañamos tu camino incluso después de que sales del concesionario.</p>
+        </div>
+    </section>
+
+    <section class="historia-full">
+        <div class="historia-text">
+            <h2>ZK MENDOZA: <span style="color:var(--primary)">PASIÓN POR LAS RUTAS</span></h2>
+            <br>
+            <p>Nacimos del sueño de llevar las mejores marcas de motociclismo a cada rincón de la ciudad. Entendemos que una moto no es solo un medio de transporte, es libertad, es adrenalina y es una extensión de tu personalidad.</p>
+            <br>
+            <p>En ZK Mendoza nos especializamos en motos de alto cilindraje y modelos icónicos, ofreciendo tanto máquinas nuevas como usadas seleccionadas con los más altos estándares de calidad.</p>
+        </div>
+        <div class="historia-img">
+            <img src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?q=80&w=1974" alt="Motos ZK">
+        </div>
+    </section>
+
+    <footer style="background:var(--dark); color:white; padding: 40px; text-align:center;">
+        <p>© 2026 ZK Mendoza Motos - Barranquilla, Colombia</p>
+    </footer>
+</body>
+</html>

@@ -25,7 +25,7 @@
     <header id="inicio" class="hero">
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <h1>VIVE LA PASIÓN EN DOS RUEDAS</h1>
+            <h1>VIVE LA PASIÓN <br><span>EN DOS RUEDAS</span></h1>
         </div>
     </header>
 
@@ -40,7 +40,7 @@
             </div>
             <div class="filtro-marca">
                 <select id="brand-select">
-                    <option value="Todas">Filtrar por Marca: Todas</option>
+                    <option value="Todas">Todas las Marcas</option>
                     <option value="Honda">Honda</option>
                     <option value="Yamaha">Yamaha</option>
                     <option value="Suzuki">Suzuki</option>
@@ -53,15 +53,24 @@
         <div class="bike-grid" id="bike-grid"></div>
     </section>
 
+    <!-- MODAL CORREGIDO -->
     <div id="bike-modal" class="modal hidden">
-        <div class="modal-content">
-            <button class="close-modal" id="close-modal"><i class="fa-solid fa-arrow-left"></i> Volver al Catálogo</button>
+        <div class="modal-container">
+            <button class="close-modal" id="close-modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
             <div class="modal-layout">
                 <div class="modal-image-container" id="modal-image"></div>
                 <div class="modal-details">
+                    <span id="modal-badge" class="badge-estado"></span>
                     <h2 id="modal-title" class="bike-title"></h2>
                     <h3 id="modal-price" class="bike-price"></h3>
-                    <div class="specs-grid" id="modal-specs"></div>
+                    
+                    <div class="specs-grid" id="modal-specs">
+                        <!-- JS inyectará las specs aquí -->
+                    </div>
+
                     <div class="modal-actions">
                         <a href="#" id="modal-whatsapp-btn" class="btn-asesor" target="_blank">
                             <i class="fa-brands fa-whatsapp"></i> COTIZAR POR WHATSAPP
